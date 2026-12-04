@@ -1,7 +1,7 @@
 {
-  "version": "skills:generate-spec@2.4,plan-repos@1.1,fix-incident@1.3,implement-change@1.12,archive-change@1.1,verify-change@1.10,publish-release@1.2,resolve-integration@1.2;security:-;sync:-;release:-",
-  "hash": "7c4b034407218290bd48371555b4d251e27f7777859bba914c9df62385f4a6c8",
-  "generatedAt": "2026-11-24T03:47:41.837Z",
+  "version": "skills:generate-spec@2.5,plan-repos@1.1,fix-incident@1.3,implement-change@1.12,archive-change@1.1,verify-change@1.11,publish-release@1.2,resolve-integration@1.2;security:-;sync:-;release:-",
+  "hash": "57109646aa880e81524e11c59c88731f9e9b85578006a83a5d39bfbab4ff5c85",
+  "generatedAt": "2026-12-04T01:29:18.283Z",
   "files": [
     ".claude/skills/archive-change/SKILL.md",
     ".claude/skills/fix-incident/SKILL.md",
